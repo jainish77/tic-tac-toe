@@ -1,0 +1,42 @@
+/* Global typography, colors, and background gradient. */
+:root {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont,
+    'Helvetica Neue', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #f0f4ff;
+  background: radial-gradient(120% 120% at 50% 0%, #4c62f0 0%, #0a162f 55%, #050914 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure consistent box sizing across elements. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Center the app card in the viewport with breathing room. */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem;
+  background: transparent;
+}
+
+/* Normalize button typography. */
+button {
+  font-family: inherit;
+}
+
+/* High-contrast focus state for keyboard users. */
+button:focus-visible {
+  outline: 3px solid rgba(112, 240, 255, 0.75);
+  outline-offset: 3px;
+}
